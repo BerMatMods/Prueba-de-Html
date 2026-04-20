@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="gold">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="La Magia del Barbero es una barbería profesional ubicada en Andahuaylas, Apurimac . Ofrecemos cortes modernos y clásicos para niños, jóvenes y adultos, arreglo de barba, colorimetría y tratamientos faciales. Vive una experiencia de barbería premium con atención personalizada y estilo." />
+    <meta name="author" content="BerMatMods - Desarrollo Web" />
+    <meta name="google-site-verification" content="JG8_KsOCw2MKItELjrA7vFLxZwO_NQsJsUs1s6prI8A" />
+    <link rel="icon" type="image/jpg" href="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/main/logo%20de%20la%20barber%C3%ADa.jpg" />
+    <link rel="icon" type="image/jpg" sizes="16x16" href="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/main/logo%20de%20la%20barber%C3%ADa.jpg" />
+    <link rel="icon" type="image/jpg" sizes="32x32" href="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/main/logo%20de%20la%20barber%C3%ADa.jpg" />
+    <link rel="icon" type="image/jpg" sizes="48x48" href="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/main/logo%20de%20la%20barber%C3%ADa.jpg" />
+    <link rel="icon" type="image/jpg" sizes="192x192" href="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/main/logo%20de%20la%20barber%C3%ADa.jpg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/main/logo%20de%20la%20barber%C3%ADa.jpg" />
+    <link rel="shortcut icon" type="image/jpg" href="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/main/logo%20de%20la%20barber%C3%ADa.jpg" />
+    <title>
+      La Magia Del Barbero | Kennedy Ramirez
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&amp;family=Rajdhani:wght@300;500;700&amp;display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header id="mainHeader">
+      <div class="container">
+        <nav>
+          <a href="#" class="logo">          <img src="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/main/logo%20sin%20fondo.png" alt="La Magia Del Barbero" />
+          BARBER
+          <span>          SHOP
+</span>
+</a>
+          <button class="mobile-toggle" id="mobileToggle" aria-label="Menú">
+            <i class="fas fa-bars"></i>
+          </button>
+          <ul class="nav-links" id="navLinks">
+            <li>
+              <a href="#inicio">              Inicio
+</a>
+            </li>
+            <li>
+              <a href="#servicios">              Servicios
+</a>
+            </li>
+            <li>
+              <a href="#profesionales">              Profesionales
+</a>
+            </li>
+            <li>
+              <a href="#reservas">              Reservas
+</a>
+            </li>
+            <li>
+              <a href="#ubicacion">              Ubicación
+</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <section id="inicio" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-badge" id="themeToggle" title="Clic para cambiar tema">
+            💈𝗕𝗮𝗿𝗯𝗲𝗿 𝗦𝗵𝗼𝗽💈
+          </div>
+          <h1>
+            La Magia Del Barbero
+          </h1>
+          <p>
+            Cortes de alta precisión, barba escultural y experiencias únicas en Andahuaylas. Donde el estilo encuentra su esencia.
+          </p>
+          <a href="#servicios" class="btn">          <i class="fas fa-cut"></i>
+          Nuestros Servicios
+</a>
+        </div>
+      </div>
+    </section>
+    <section id="servicios">
+      <div class="container">
+        <div class="section-header">
+          <h2>
+            Nuestros Servicios
+          </h2>
+          <p>
+            Calidad profesional con técnicas de vanguardia
+          </p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=800" alt="Tratamiento Facial" class="service-image" />
+            <div class="service-content">
+              <h3>
+                Tratamiento Facial
+              </h3>
+              <p class="service-description">
+                Limpieza profunda e hidratación profesional
+              </p>
+              <div class="service-meta">
+                <span class="service-time">                <i class="far fa-clock"></i>
+                30 MIN
+</span>
+                <span class="service-price">                S/ 25
+</span>
+              </div>
+              <button class="btn btn-book" onclick="selectService(&#39;Tratamiento facial&#39;, 25)">
+                <i class="fas fa-plus"></i>
+                Reservar
+              </button>
+            </div>
+          </div>
+          <div class="service-card">
+            <img src="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/main/Archivos/Corte%20Moderno%2BCejas.jpeg" alt="Corte Moderno" class="service-image" />
+            <div class="service-content">
+              <h3>
+                Corte Moderno + Cejas
+              </h3>
+              <p class="service-description">
+                Diseño actual con acabado perfecto
+              </p>
+              <div class="service-meta">
+                <span class="service-time">                <i class="far fa-clock"></i>
+                30 MIN
+</span>
+                <span class="service-price">                S/ 15
+</span>
+              </div>
+              <button class="btn btn-book" onclick="selectService(&#39;Corte moderno + diseño de cejas&#39;, 15)">
+                <i class="fas fa-plus"></i>
+                Reservar
+              </button>
+            </div>
+          </div>
+          <div class="service-card" style="border-color: var(--primary-light);">
+            <img src="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/main/Archivos/Corte%20Premium.jpeg" alt="Corte Premium" class="service-image" />
+            <div class="service-content">
+              <h3>
+                Corte Premium
+              </h3>
+              <p class="service-description">
+                Experiencia completa: corte + facial + ondulación + lavado
+              </p>
+              <div class="service-meta">
+                <span class="service-time">                <i class="far fa-clock"></i>
+                120 MIN
+</span>
+                <span class="service-price">                S/ 80
+</span>
+              </div>
+              <button class="btn btn-book" onclick="selectService(&#39;Corte premium&#39;, 80)">
+                <i class="fas fa-crown"></i>
+                Reservar
+              </button>
+            </div>
+          </div>
+          <div class="service-card">
+            <img src="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/main/Archivos/Corte%2BBarba%2BCeja.jpg" alt="Corte Completo" class="service-image" />
+            <div class="service-content">
+              <h3>
+                Corte + Barba + Ceja
+              </h3>
+              <p class="service-description">
+                Servicio integral con lavado incluido
+              </p>
+              <div class="service-meta">
+                <span class="service-time">                <i class="far fa-clock"></i>
+                45 MIN
+</span>
+                <span class="service-price">                S/ 25
+</span>
+              </div>
+              <button class="btn btn-book" onclick="selectService(&#39;Corte + barba + ceja + lavado&#39;, 25)">
+                <i class="fas fa-plus"></i>
+                Reservar
+              </button>
+            </div>
+          </div>
+          <div class="service-card">
+            <img src="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/main/Archivos/Corte%20Cl%C3%A1sico.jpeg" alt="Corte Clásico" class="service-image" />
+            <div class="service-content">
+              <h3>
+                Corte Clásico
+              </h3>
+              <p class="service-description">
+                Estilo atemporal con técnica tradicional
+              </p>
+              <div class="service-meta">
+                <span class="service-time">                <i class="far fa-clock"></i>
+                20 MIN
+</span>
+                <span class="service-price">                S/ 10
+</span>
+              </div>
+              <button class="btn btn-book" onclick="selectService(&#39;Corte clásico&#39;, 10)">
+                <i class="fas fa-plus"></i>
+                Reservar
+              </button>
+            </div>
+          </div>
+          <div class="service-card">
+            <img src="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/main/Archivos/Ondulaci%C3%B3n.jpg" alt="Ondulación" class="service-image" />
+            <div class="service-content">
+              <h3>
+                Ondulación
+              </h3>
+              <p class="service-description">
+                Ondas definidas y duraderas
+              </p>
+              <div class="service-meta">
+                <span class="service-time">                <i class="far fa-clock"></i>
+                90 MIN
+</span>
+                <span class="service-price">                S/ 30
+</span>
+              </div>
+              <button class="btn btn-book" onclick="selectService(&#39;Ondulación 30&#39;, 30)">
+                <i class="fas fa-plus"></i>
+                Reservar
+              </button>
+            </div>
+          </div>
+          <div class="service-card">
+            <img src="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/main/Archivos/Tinte.jpg" alt="Tinte" class="service-image" />
+            <div class="service-content">
+              <h3>
+                Tinte Negro
+              </h3>
+              <p class="service-description">
+                Coloración profesional de alta duración
+              </p>
+              <div class="service-meta">
+                <span class="service-time">                <i class="far fa-clock"></i>
+                30 MIN
+</span>
+                <span class="service-price">                S/ 25
+</span>
+              </div>
+              <button class="btn btn-book" onclick="selectService(&#39;Tinte negro&#39;, 25)">
+                <i class="fas fa-plus"></i>
+                Reservar
+              </button>
+            </div>
+          </div>
+          <div class="service-card">
+            <img src="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/main/Archivos/Limpieza%20del%20Rostro.jpeg" alt="Limpieza" class="service-image" />
+            <div class="service-content">
+              <h3>
+                Limpieza del Rostro
+              </h3>
+              <p class="service-description">
+                Exfoliación y purificación profunda
+              </p>
+              <div class="service-meta">
+                <span class="service-time">                <i class="far fa-clock"></i>
+                20 MIN
+</span>
+                <span class="service-price">                S/ 15
+</span>
+              </div>
+              <button class="btn btn-book" onclick="selectService(&#39;Limpieza del rostro&#39;, 15)">
+                <i class="fas fa-plus"></i>
+                Reservar
+              </button>
+            </div>
+          </div>
+          <div class="service-card">
+            <img src="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/main/Archivos/Corte%2BFacial%2BCeja.jpeg" alt="Servicio Completo" class="service-image" />
+            <div class="service-content">
+              <h3>
+                Corte + Facial + Ceja
+              </h3>
+              <p class="service-description">
+                Pack premium de transformación total
+              </p>
+              <div class="service-meta">
+                <span class="service-time">                <i class="far fa-clock"></i>
+                45 MIN
+</span>
+                <span class="service-price">                S/ 50
+</span>
+              </div>
+              <button class="btn btn-book" onclick="selectService(&#39;Corte, facial, lavado + diseño de ceja&#39;, 50)">
+                <i class="fas fa-plus"></i>
+                Reservar
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- === SECCIÓN PROFESIONALES - SIMPLIFICADA === -->
+    <section id="profesionales" style="background: var(--black-card);">
+      <div class="container">
+        <div class="section-header">
+          <h2>
+            Profesionales
+          </h2>
+        </div>
+        <div class="professionals-grid">
+          <div class="professional-card">
+            <div class="professional-image-wrapper">
+              <img src="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/700b79340b1386ebd6f6a1931781386c1e493bdd/Foto%20del%20Barbero.jpg" alt="Kennedy Ramirez" class="professional-image" loading="lazy" />
+            </div>
+            <div class="professional-body">
+              <h3>
+                Kennedy Ramirez
+              </h3>
+              <div class="specialty">
+                Barbero Profesional
+              </div>
+              <p>
+                Especialista en cortes de precisión, colorimetría avanzada, ondulación moderna y tratamientos faciales premium. +5 años de experiencia transformando estilos.
+              </p>
+            </div>
+          </div>
+          <div class="professional-card">
+            <div class="professional-image-wrapper">
+              <img src="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/700b79340b1386ebd6f6a1931781386c1e493bdd/foto%20de%20la%20Barbera.jpg" alt="Ruth Elizabeth Ñt" class="professional-image" loading="lazy" />
+            </div>
+            <div class="professional-body">
+              <h3>
+                Ruth Elizabeth Ñt
+              </h3>
+              <div class="specialty">
+                Estilista Profesional
+              </div>
+              <p>
+                Experta en cortes femeninos y masculinos, colorimetría personalizada, ondulaciones duraderas y asesoría de imagen. Pasión por realzar tu belleza natural.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- === FIN SECCIÓN PROFESIONALES === -->
+    <section id="reservas" class="booking-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>
+            Reserva Tu Cita
+          </h2>
+        </div>
+        <div class="booking-card">
+          <div class="booking-form" id="bookingForm">
+            <h3>
+              ♕︎Completa Tus Datos ♕︎
+            </h3>
+            <div class="form-grid">
+              <div class="form-group">
+                <label>
+                  Servicio
+                </label>
+                <select class="form-control" id="service" required="">
+                  <option value="">
+                    Selecciona un servicio
+                  </option>
+                  <option value="Tratamiento facial|25">
+                    TRATAMIENTO FACIAL - S/ 25
+                  </option>
+                  <option value="Corte moderno + diseño de cejas|15">
+                    CORTE MODERNO + CEJAS - S/ 15
+                  </option>
+                  <option value="Corte premium|80">
+                    CORTE PREMIUM - S/ 80
+                  </option>
+                  <option value="Corte + barba + ceja + lavado|25">
+                    CORTE + BARBA + CEJA - S/ 25
+                  </option>
+                  <option value="Corte clásico|10">
+                    CORTE CLÁSICO - S/ 10
+                  </option>
+                  <option value="Ondulación 30|30">
+                    ONDULACIÓN 30 - S/ 30
+                  </option>
+                  <option value="Tinte negro|25">
+                    TINTE NEGRO - S/ 25
+                  </option>
+                  <option value="Limpieza del rostro|15">
+                    LIMPIEZA DEL ROSTRO - S/ 15
+                  </option>
+                  <option value="Corte, facial, lavado + diseño de ceja|50">
+                    CORTE + FACIAL + CEJA - S/ 50
+                  </option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>
+                  Profesional
+                </label>
+                <select class="form-control" id="professional" required="">
+                  <option value="Kennedy Ramirez|51977355999|BARBERO">
+                    KENNEDY RAMIREZ
+                  </option>
+                  <option value="Ruth Elizabeth Ñt|51979014679|BARBERA">
+                    RUTH ELIZABETH ÑT
+                  </option>
+                </select>
+              </div>
+              <div class="form-row">
+                <div class="form-group">
+                  <label>
+                    Fecha
+                  </label>
+                  <input type="date" class="form-control" id="date" required="" />
+                </div>
+                <div class="form-group">
+                  <label>
+                    Hora
+                  </label>
+                  <select class="form-control" id="time" required="">
+                    <option value="">
+                      Selecciona hora
+                    </option>
+                    <option value="08:00">
+                      08:00
+                    </option>
+                    <option value="09:00">
+                      09:00
+                    </option>
+                    <option value="10:00">
+                      10:00
+                    </option>
+                    <option value="11:00">
+                      11:00
+                    </option>
+                    <option value="12:00">
+                      12:00
+                    </option>
+                    <option value="13:00">
+                      13:00
+                    </option>
+                    <option value="14:00">
+                      14:00
+                    </option>
+                    <option value="15:00">
+                      15:00
+                    </option>
+                    <option value="16:00">
+                      16:00
+                    </option>
+                    <option value="17:00">
+                      17:00
+                    </option>
+                    <option value="18:00">
+                      18:00
+                    </option>
+                    <option value="19:00">
+                      19:00
+                    </option>
+                    <option value="20:00">
+                      20:00
+                    </option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group">
+                <label>
+                  Nombre Completo
+                </label>
+                <input type="text" class="form-control" id="name" placeholder="Tu nombre" required="" />
+              </div>
+              <div class="form-group">
+                <label>
+                  Teléfono
+                </label>
+                <input type="tel" class="form-control" id="phone" placeholder="+51 9XX XXX XXX" required="" />
+              </div>
+              <div class="form-group">
+                <label>
+                  Email (Opcional)
+                </label>
+                <input type="email" class="form-control" id="email" placeholder="tu@email.com" />
+              </div>
+            </div>
+            <div class="booking-summary" id="summary" style="display: none;">
+              <div class="summary-item">
+                <span>                SERVICIO:
+</span>
+                <span id="sumService">                -
+</span>
+              </div>
+              <div class="summary-item">
+                <span>                PROFESIONAL:
+</span>
+                <span id="sumProfessional">                -
+</span>
+              </div>
+              <div class="summary-item">
+                <span>                FECHA:
+</span>
+                <span id="sumDate">                -
+</span>
+              </div>
+              <div class="summary-item">
+                <span>                TOTAL:
+</span>
+                <span id="sumPrice">                S/ 0
+</span>
+              </div>
+            </div>
+            <button class="btn" onclick="confirmBooking()" style="width: 100%; justify-content: center; margin-top: 12px; font-size: 1rem; padding: 16px;">
+              <i class="fas fa-check-circle"></i>
+              Confirmar Reserva
+            </button>
+          </div>
+          <div class="confirmation" id="confirmation">
+            <div class="confirmation-icon">
+              <i class="fas fa-check"></i>
+            </div>
+            <h3>
+              !Clic para confirmar!
+            </h3>
+            <p>
+              Tu reserva está lista. Solo falta un último paso...
+            </p>
+            <div class="confirmation-note">
+              <i class="fas fa-info-circle"></i>
+              <strong>              Importante:
+</strong>
+              Presiona el botón para enviar tu confirmación directa por WhatsApp. ¡Es rápido y seguro!
+            </div>
+            <a href="#" class="whatsapp-confirm" id="whatsappLink" target="_blank">            <i class="fab fa-whatsapp"></i>
+            Confirmar por WhatsApp
+</a>
+            <p style="font-size: 0.9rem; color: var(--gray); margin-top: 12px;">
+              <i class="fas fa-shield-alt"></i>
+              Tus datos están protegidos. Solo tu profesional recibirá tu información.
+            </p>
+            <button class="btn btn-outline btn-reset" onclick="resetForm()">
+              <i class="fas fa-plus"></i>
+              Nueva Reserva
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="ubicacion" class="location-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>
+            Ubicación
+          </h2>
+        </div>
+        <div class="location-grid">
+          <div class="map-frame">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3924.1234567890123!2d-73.39512345678901!3d-13.654321098765432!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x916f0c1234567890%3A0x1234567890abcdef!2sAv.%20Juan%20Antonio%20Trelles%20153%2C%20Andahuaylas!5e1!3m2!1ses!2spe!4v1234567890123!5m2!1ses!2spe" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación de La Magia Del Barbero">
+            </iframe>
+          </div>
+          <div class="contact-panel">
+            <h3>
+              <i class="fas fa-headset"></i>
+              Contacto
+            </h3>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <strong>                Dirección
+</strong>
+                <p>
+                  Av. Juan Antonio Trelles 153, Andahuaylas, Perú
+                </p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <strong>                Teléfono
+</strong>
+                <p>
+                  <a href="tel:+51977355999">                  +51 977 355 999
+</a>
+                </p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <strong>                Email
+</strong>
+                <p>
+                  <a href="mailto:kennedyramirez27@gmail.com">                  kennedyramirez27@gmail.com
+</a>
+                </p>
+              </div>
+            </div>
+            <a href="https://wa.me/51977355999" class="btn" style="width: 100%; justify-content: center; margin-top: 20px;">            <i class="fab fa-whatsapp"></i>
+            Contactar
+</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div class="container">
+        <div class="footer-logo">
+          <img id="footerLogo" src="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/main/logo%20neon%20dorado.png" alt="La Magia Del Barbero - Logo Neón" />
+        </div>
+        <div class="social-bar">
+          <a href="https://www.facebook.com/share/1BHEnX7T2R/" target="_blank" class="social-btn" title="Facebook">          <i class="fab fa-facebook-f"></i>
+</a>
+          <a href="https://www.tiktok.com/@lamagiadelbarbero.5?_r=1&amp;_t=ZS-959FUquo0m5" target="_blank" class="social-btn" title="TikTok">          <i class="fab fa-tiktok"></i>
+</a>
+          <a href="https://wa.me/51977355999" target="_blank" class="social-btn" title="WhatsApp">          <i class="fab fa-whatsapp"></i>
+</a>
+        </div>
+        <div class="copyright">
+          ©
+          <span id="year"></span>
+          La Magia y Barbero - Todos los derechos reservados
+          <br />
+          <a href="https://bermat-code-pz0m.onrender.com/" target="_blank">          © BERMA𝐓-CODE𖤍
+</a>
+        </div>
+      </div>
+    </footer>
+    <a href="https://wa.me/51977355999" class="whatsapp-float" target="_blank">    <img id="whatsappImg" src="https://raw.githubusercontent.com/BerMatMods/La-Magia-Del-Barbero/main/WhatsApp%20dorado.png" alt="WhatsApp" />
+</a>
+    <div class="modal" id="warningModal">
+      <div class="modal-box">
+        <button class="modal-close" onclick="closeModal()">
+          ×
+        </button>
+        <div class="modal-icon">
+          <i class="fas fa-exclamation-triangle"></i>
+        </div>
+        <h3 class="modal-title">
+          Datos Incompletos
+        </h3>
+        <p class="modal-text">
+          Para confirmar tu reserva, completa todos los campos obligatorios. ¡Es rápido y seguro!
+        </p>
+        <button class="modal-btn" onclick="closeModalAndScroll()">
+          <i class="fas fa-arrow-down"></i>
+          Ir al Formulario
+        </button>
+      </div>
+    </div>
+    <script src="script.js" defer="">
+    </script>
+  </body>
+</html>
